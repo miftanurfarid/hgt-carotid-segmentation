@@ -1,4 +1,4 @@
-torch==2.14.1+cpu
+torch>=2.0
 opencv-python==5.0.0.93
 Pillow==11.3.0
 albumentations==2.0.8
