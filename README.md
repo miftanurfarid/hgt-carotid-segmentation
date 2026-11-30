@@ -17,7 +17,7 @@ Pixel-level boundary annotation for carotid intima-media thickness (IMT) segment
 + Your data path should look like this:
     ```
     data
-    └── CUBS2
+    └── cubs2
         ├── CF
         ├── CUBS-tech-SNR-geometry.xlsx
         ├── Folds
