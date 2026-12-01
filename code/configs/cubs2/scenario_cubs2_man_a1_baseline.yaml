@@ -1,0 +1,24 @@
+# File: code/configs/cubs2/scenario_cubs2_man_a1_baseline.yaml
+# CUBS2 baseline: Manual-A1 as the reference for comparison with hybrid ground truth.
+experiment_name: "UNet_CUBS2_ManA1_Baseline"
+
+model:
+  name: "UNet"
+  input_size: [256, 256]
+
+training:
+  batch_size: 4
+  lr: 0.0001
+  epochs: 50
+  patience: 10
+  k_folds: 5
+
+dataset:
+  name: "cubs2"
+  images_subfolder: "images"
+  labels_subfolder: "LIMA-Profiles/Manual-A1"
+  masks_folder: "MASKS_PCHIP_MAN_A1"
+  cf_subfolder: "CF"
+  use_pchip: true
+  split_ratios: [0.7, 0.3]
+  augmentations: []

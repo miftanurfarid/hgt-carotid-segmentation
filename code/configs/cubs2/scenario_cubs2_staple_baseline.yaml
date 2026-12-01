@@ -1,0 +1,27 @@
+# File: code/configs/cubs2/scenario_cubs2_staple_baseline.yaml
+# CUBS2 baseline: STAPLE consensus from seven CUBS2 segmentation algorithms.
+# STAPLE = Simultaneous Truth and Performance Level Estimation (Warfield et al. 2004)
+experiment_name: "UNet_CUBS2_STAPLE_Baseline"
+
+model:
+  name: "UNet"
+  input_size: [256, 256]
+
+training:
+  batch_size: 4
+  lr: 0.0001
+  epochs: 50
+  patience: 10
+  k_folds: 5
+  num_workers: 2
+
+dataset:
+  name: "cubs2"
+  images_subfolder: "images"
+  labels_subfolder: "LIMA-Profiles/Manual-A1"
+  ref_masks_folder: "MASKS_PCHIP_MAN_A1"  # Manual-A1 is the clinical reference for MAE.
+  masks_folder: "MASKS_STAPLE"
+  cf_subfolder: "CF"
+  use_pchip: true
+  split_ratios: [0.7, 0.3]
+  augmentations: []
