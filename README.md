@@ -124,3 +124,7 @@ Open `metrics.json` in the directory passed to `--output-dir` to read the result
 | `metrics.json` | Validation Dice per fold and ensemble test Dice, IoU, and cIMT MAE. Written after evaluation; includes the run mode. |
 
 Dice uses the scenario's target mask; MAE uses Manual-A1 as the common reference. ICC and Wilcoxon analyses are not part of this training command. Matching the paper's stated loss does not guarantee identical published values.
+
+## License
+
+The source code in this repository is licensed under the [MIT License](LICENSE). The license does not cover the [CUBS2 dataset](https://doi.org/10.17632/m7ndn58sv6.1), the [IEEE paper](https://ieeexplore.ieee.org/document/11766385), or model checkpoints. The dataset and paper are subject to their own terms. No checkpoint license is granted by this notice.
